@@ -23,16 +23,17 @@ This roadmap separates research, architecture, implementation and validation. Ph
 
 **Exit gate:** Organizational blueprint reviewed and approved.
 
-## Stage 2 — AI workforce research
-1. Compare agent runtime frameworks.
-2. Define employee identity versus runtime process.
-3. Research model/provider abstraction.
-4. Research employee instructions, skills and tool profiles.
-5. Research short-term context and long-term memory.
-6. Research worker scheduling and compute control.
-7. Define agent lifecycle, failures and recovery.
+## Stage 2 — AI employee intelligence
+1. Define persistent employee identity separately from model sessions and worker processes.
+2. Compare agent runtimes and workflow orchestration libraries.
+3. Define agent profile, role instructions, capability tags and model-provider policy.
+4. Compare local inference engines and candidate models.
+5. Define bounded run lifecycle, scheduling, budgets, retries and recovery.
+6. Define memory categories, ownership and access boundaries.
+7. Define tool, skill and MCP integration contracts.
+8. Create benchmark scenarios and choose a framework/model only after proof of concept.
 
-**Exit gate:** Agent architecture selected with benchmark plan.
+**Exit gate:** Employee intelligence architecture and benchmark-backed runtime recommendation approved.
 
 ## Stage 3 — Executive and decision architecture
 1. Define CEO operating responsibilities.

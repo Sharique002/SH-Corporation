@@ -1,7 +1,7 @@
 # SH Corporation
 
-**Autonomous AI Company Operating System**  
-**Project stage:** Research and architecture discovery  
+**Autonomous AI Company Operating System**
+**Project stage:** Research and architecture discovery
 **Repository intent:** Documentation-first greenfield project
 
 SH Corporation is planned as a founder-led, local-first AI organization. It will model a company with executives, departments, managers and AI employees that coordinate and perform verifiable work under explicit governance.
@@ -18,7 +18,28 @@ SH Corporation is planned as a founder-led, local-first AI organization. It will
 6. [Role catalogue](docs/01-organizational-design/03-role-catalogue.md)
 7. [Authority and governance](docs/01-organizational-design/04-authority-and-governance.md)
 8. [Decisions and open questions](docs/01-organizational-design/05-decisions-and-open-questions.md)
-9. [Research sources](docs/01-organizational-design/06-research-sources.md)
+9. [Mission 02 — AI employee intelligence architecture](docs/02-ai-employee-intelligence/01-ai-employee-architecture.md)
+10. [Agent framework comparison](docs/02-ai-employee-intelligence/02-agent-framework-comparison.md)
+11. [Local model and inference research](docs/02-ai-employee-intelligence/03-local-model-and-inference-research.md)
+12. [Memory and context architecture](docs/02-ai-employee-intelligence/04-memory-and-context-architecture.md)
+13. [Tools, skills and capability model](docs/02-ai-employee-intelligence/05-tools-skills-and-capabilities.md)
+14. [Mission 02 decisions and benchmark plan](docs/02-ai-employee-intelligence/06-decisions-and-benchmark-plan.md)
+15. [Mission 02 research sources](docs/02-ai-employee-intelligence/07-research-sources.md)
+
+## Repository structure (current documentation)
+
+```text
+SH-Corporation/
+├── README.md
+├── .github/
+│   └── CONTRIBUTING.md
+└── docs/
+    ├── 00-project/
+    ├── 01-organizational-design/
+    └── 02-ai-employee-intelligence/
+```
+
+The folders contain research dossiers, decision records and the step-by-step roadmap. The research programme describes the planned future structure.
 
 ## Project rules
 
@@ -38,8 +59,9 @@ SH Corporation is planned as a founder-led, local-first AI organization. It will
 |---|---|---|
 | R00 | Vision, requirements and feasibility | First-pass baseline documented; detailed technical feasibility continues in later missions |
 | R01 | Corporate structure and organizational design | Research dossier published; founder approval pending |
-| R02–R13 | Intelligence, workflows, departments, communication, memory, execution, security, evaluation, UX, infrastructure and final architecture | Not started |
+| R02 | AI employee identity and intelligence | Desk research dossier published; hardware and framework POCs pending |
+| R03–R13 | Executive intelligence, workflows, departments, communication, memory, execution, security, evaluation, UX, infrastructure and final architecture | Not started |
 
 ## Important boundary
 
-This repository package contains research and architecture documentation only. It does not contain a functioning AI company, legal entity, payroll system, banking system or production service. Application implementation begins only after the consolidated architecture is reviewed and approved.
+This repository contains research and architecture documentation only. It does not contain a functioning AI company, legal entity, payroll system, banking system or production service. Application implementation begins only after the consolidated architecture is reviewed and approved.
